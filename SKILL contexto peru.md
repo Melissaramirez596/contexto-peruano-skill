@@ -1,5 +1,5 @@
 ---
-name: contexto-peruano
+name: peru
 description: Busca y sintetiza data pública peruana y regional (INEI, SBS, BCRP, APESEG, BID, Banco Mundial) para fundamentar contexto socioeconómico o benchmarking sectorial en cualquier proyecto. Úsalo siempre que se necesite fundamentar una afirmación sobre la realidad peruana (nivel educativo, acceso digital, penetración de seguros, comportamiento de consumo financiero, indicadores demográficos o macroeconómicos) con dato verificable, en vez de asumirla, generalizarla o citarla de memoria. Se activa también cuando el usuario menciona INEI, SBS, BCRP, APESEG, BID, o pide "dato oficial", "cifra verificada", "benchmarking del sector" o "contexto peruano".
 ---
 
